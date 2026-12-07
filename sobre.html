@@ -84,6 +84,44 @@
   </div>
 </section>
 
+<!-- TAILÂNDIA 2026 -->
+<section id="tailandia">
+  <div class="container">
+    <div class="reveal" style="max-width:820px;">
+      <span class="eyebrow">Outubro de 2026</span>
+      <h2>Minha última ida <em>à Tailândia</em>.</h2>
+      <hr class="gold-rule">
+      <p style="color:var(--muted);">Voltei em outubro de 2026. Templos, monges, a prática no parque ao amanhecer e a natureza que cerca tudo isso. São registros meus, do lugar de onde vem boa parte do que eu ensino.</p>
+    </div>
+    <div class="tai-videos" style="margin-top:2.4rem;">
+      <video class="reveal" muted loop playsinline preload="metadata" poster="media/tailandia-parque-capa.jpg" aria-label="Prática de tai chi em um parque na Tailândia"><source src="media/tailandia-parque.mp4" type="video/mp4"></video>
+      <video class="reveal d1" muted loop playsinline preload="metadata" poster="media/tailandia-cachoeira-capa.jpg" aria-label="Cachoeira em meio à mata na Tailândia"><source src="media/tailandia-cachoeira.mp4" type="video/mp4"></video>
+    </div>
+    <div class="grid-3 galeria" style="margin-top:1.6rem;">
+      <img class="photo portrait reveal" src="img/tailandia-2026/monges-rio.jpg" alt="Dois monges de manto laranja olhando o rio e o templo Wat Arun" loading="lazy">
+      <img class="photo portrait reveal d1" src="img/tailandia-2026/buda-dourado.jpg" alt="Buda dourado no interior de um templo" loading="lazy">
+      <img class="photo portrait reveal d2" src="img/tailandia-2026/escadaria-nevoa.jpg" alt="Escadaria de um templo na mata, entre a névoa" loading="lazy">
+      <img class="photo portrait reveal" src="img/tailandia-2026/monges-templo.jpg" alt="Monges conversando na entrada de um templo" loading="lazy">
+      <img class="photo portrait reveal d1" src="img/tailandia-2026/templo-branco.jpg" alt="Templo Branco refletido no lago" loading="lazy">
+      <img class="photo portrait reveal d2" src="img/tailandia-2026/barco-praia.jpg" alt="Barco tradicional em uma praia de água clara" loading="lazy">
+    </div>
+  </div>
+</section>
+<style>
+.tai-videos{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;max-width:760px;margin-inline:auto;}
+.tai-videos video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;box-shadow:0 24px 60px rgba(23,18,8,.22);background:#171208;}
+@media (max-width:480px){.tai-videos{gap:.8rem;}}
+</style>
+<script>
+(function(){
+  var vs=document.querySelectorAll('.tai-videos video'); if(!vs.length) return;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){ vs.forEach(function(v){v.controls=true;}); return; }
+  if(!('IntersectionObserver' in window)) return;
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ var v=e.target; if(e.isIntersecting){ var p=v.play(); if(p&&p.catch) p.catch(function(){ v.controls=true; }); } else { v.pause(); } }); },{threshold:.25});
+  vs.forEach(function(v){ io.observe(v); });
+})();
+</script>
+
 <section class="final-cta">
   <div class="container reveal">
     <h2>Se isso faz sentido para você, <em>comece pelos ebooks</em>.</h2>
